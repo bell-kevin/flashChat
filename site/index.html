@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#c9f0de" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14172e" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Spot the Bot is a free party game for one phone. Everybody answers a silly question, an AI slips in an answer of its own, and you guess which one it wrote." />
+    <meta property="og:title" content="Spot the Bot" />
+    <meta property="og:description" content="A free party game for one phone. One of these answers was written by an AI. Can you tell which?" />
+    <!-- Scripts only from this site. The AI's files come from the other two addresses. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' blob: data: https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Spot the Bot" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spot the Bot</title>
+  </head>
+  <body>
+    <div id="app" class="app"></div>
+    <noscript>Spot the Bot needs JavaScript to run.</noscript>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

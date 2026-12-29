@@ -95,7 +95,7 @@ export function setup(game) {
     h('div', { class: 'start' }, main('Start', start)),
     h('footer', { class: 'foot' },
       'Free and open source, under the AGPL. ',
-      h('a', { href: 'https://github.com/bell-kevin/flashChat' }, 'Get the source code'), '. ',
+      h('a', { href: 'https://github.com/bell-kevin/spot-the-bot' }, 'Get the source code'), '. ',
       h('a', { href: 'notices.txt' }, 'Licenses'), '.'));
 }
 

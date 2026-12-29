@@ -2,7 +2,7 @@
 
 A party game for 2 to 8 people and one phone. Everybody types an answer to the same silly question. So does an AI. All the answers show together with no names on them, and you guess which one the bot wrote.
 
-**[Play it](https://bell-kevin.github.io/flashChat/)**
+**[Play it](https://bell-kevin.github.io/spot-the-bot/)**
 
 It runs in the browser on a phone, tablet or computer. There's no account, no ads, no tracking, no server and nothing to pay for.
 

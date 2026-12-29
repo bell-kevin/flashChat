@@ -1,22 +1,18 @@
 # Third-party notices
 
-Flash Chat's original source code is licensed under AGPL-3.0-or-later. That license does not relicense third-party components.
+Spot the Bot's own code is under the AGPL, version 3 or later. These parts by others keep their own licenses. The published site carries the full license texts in `notices.txt`.
 
-## Vite 8.2.0
+## Published with the site
 
-- Project: <https://vite.dev/>
-- Source: <https://github.com/vitejs/vite>
-- License: MIT
-- Use: development server and production asset build
+- **WebLLM 0.2.89** (`@mlc-ai/web-llm`) runs the AI on the graphics chip. Apache License 2.0. <https://github.com/mlc-ai/web-llm>
+  - Its file includes parts of Apache TVM, XGrammar and the MLC tokenizers library (Apache License 2.0) and loglevel (MIT License, copyright Tim Perry).
+- **wllama 4.1.0** (`@wllama/wllama`) runs the AI on the processor. MIT License. <https://github.com/ngxson/wllama>
+  - Its WebAssembly file includes llama.cpp and ggml (MIT License, copyright The ggml authors). <https://github.com/ggml-org/llama.cpp>
 
-Vite's transitive build-time packages and their resolved versions are recorded in `package-lock.json`. Their declared licenses are 0BSD, Apache-2.0, BSD-3-Clause, ISC, MIT, or MPL-2.0; none are loaded from a CDN at runtime.
+## Downloaded by the player's browser, and only for the live AI
 
-## Platform runtimes
+- **Qwen3.5 2B and 0.8B** by the Qwen team, Apache License 2.0, as converted by [MLC](https://huggingface.co/mlc-ai) and [Unsloth](https://huggingface.co/unsloth).
 
-- Node.js is available under the MIT license: <https://github.com/nodejs/node>
-- Deno is available under the MIT license: <https://github.com/denoland/deno>
-- Supabase Edge Functions are based on open-source Supabase and Deno components, though a hosted service may add separate terms.
+## Used to write the ready-made answers
 
-## DeepSeek V4 Pro
-
-DeepSeek publishes the downloadable V4 Pro weights under the MIT license in its official [model repository](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro). This app calls DeepSeek's hosted API; use of that service is governed separately and the service itself is not distributed with this project.
+- **Qwen3.5 4B** by the Qwen team, Apache License 2.0. The model isn't part of this project; `site/src/ready.js` holds answers it wrote.

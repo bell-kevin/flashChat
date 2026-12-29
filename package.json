@@ -1,24 +1,20 @@
 {
-  "name": "flash-chat",
+  "name": "spot-the-bot",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
+  "description": "A party game for one phone. An AI hides its answer among yours.",
   "license": "AGPL-3.0-or-later",
-  "description": "A tiny anonymous DeepSeek V4 Pro 0813 chat app.",
-  "scripts": {
-    "source": "node scripts/create-source-bundle.mjs",
-    "dev": "npm run source && node server.mjs --dev",
-    "build": "vite build && node scripts/create-source-bundle.mjs",
-    "preview": "vite preview",
-    "serve": "node server.mjs",
-    "start": "npm run build && npm run serve",
-    "test": "node --test",
-    "check": "npm test && npm run build"
-  },
+  "type": "module",
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22"
   },
-  "devDependencies": {
-    "vite": "8.2.6"
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "0.2.89",
+    "@wllama/wllama": "4.1.0"
   }
 }

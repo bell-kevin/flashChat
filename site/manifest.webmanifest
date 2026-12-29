@@ -1,0 +1,16 @@
+{
+  "name": "Spot the Bot",
+  "short_name": "Spot the Bot",
+  "description": "A free party game for one phone. An AI hides its answer among yours.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#c9f0de",
+  "theme_color": "#c9f0de",
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
